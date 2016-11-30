@@ -3,6 +3,8 @@
 - [once](#onceelm-eventnames-handler)
 - [onceBuilder](#oncebuilderon-off)
 
+<br><br>
+
 # once(elm, eventNames, handler)
 
 Bind a single or multiple single fire event handlers for one or more event names on a DOM element.
