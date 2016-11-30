@@ -1,0 +1,78 @@
+Methods to select DOM Elements from a selector
+
+## find(selector[, elm])
+
+Takes a selector and determines the correct method to find matching DOM elements in the DOM.
+
+**Supported features**
+- Wildcards
+- Multiple queries
+- Automatically chooses the optimal selector method
+
+### Parameters
+
+- _queries_ (String) - CSS query selector to find elements from
+- _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
+- **returns** (Array<HTMLElement>|HTMLElement|NULL) - The found element(s) or null
+
+### Wildcards
+- `:stylesheet` All stylesheets in the DOM
+- `:input` All input fields in the DOM (input (excluded those in `:button`), select and textarea)
+- `:input-text` All text type inputs (text, email, password, search, url, tel and textarea)
+- `:input-date` All date type inputs (date, datetime[-local], month, time and week)
+- `:input-number` All number type inputs (number and range)
+- `:radio` All radio buttons
+- `:checkbox` All checkboxes
+- `:button` All buttons (button, submit, reset, image)
+- `:comment` All HTML comments
+- `:text` All text nodes
+
+### Usage
+
+**Basic usage**
+
+```javascript
+import find from 'vanillajs-browser-helpers/find';
+
+// Find all
+const elements = find('.some-class');
+
+// Find all starting from given element
+const elements = find('.some-class', element);
+```
+
+**Wildcards**
+
+```javascript
+import find from 'vanillajs-browser-helpers/find';
+
+// Find all
+const checkboxes = find(':checkbox');
+
+// Find all starting from given element
+const checkboxes = find(':checkbox', element);
+```
+
+<br><br>
+
+## findOne(queries[, elm])
+
+Same as `find`, but only returns the first found element. 
+
+### Parameters
+
+- _queries_ (String|Array<String>) - CSS query selector to find elements from
+- _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
+- **returns** (HTMLElement|NULL) - The found element(s) or null
+
+### Usage
+
+```javascript
+import { findOne } from 'vanillajs-browser-helpers/find';
+
+// Find all
+const elements = findOne('.some-class');
+
+// Find all starting from given element
+const elements = findOne('.some-class', element);
+```
