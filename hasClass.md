@@ -11,7 +11,7 @@ Does all (or any) of the listed class names exist in the DOM elements list of cl
 
 ### Parameters
 - _elm_ (HTMLElement) - DOM Element to test
-- _classNames_ (String) - Class names to remove (each as an argument)
+- _classNames_ (String|Array\<String\>) - Class names to check
 - _any_ (Boolean) - _[optional]_ Test if at least one class name exist
 - **returns** - All/any of the class names listed were found in the elements list of class names
 
