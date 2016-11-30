@@ -43,14 +43,14 @@ document.removeEventListener('DOMContentLoaded', readyHandler, false);
 
 <br><br>
 
-# domReadyBuilder([on[, off]])
+# domReadyBuilder([on])
 
 Build an event binder that will bind event handlers to when the DOM is loaded and ready.
+(Used if fx [[eventPlus.on|eventPlus#onelm-eventnames-delegation-handler]] should to be used instead)
 
 ### Parameters
 
 - _on_ (Function) - _[optional]_ Event binder method (fallback to [[on|on]])
-- _off_ (Function) - _[optional]_ Event remover method (fallback to [[off|off]])
 - **returns** (Function) - The `domReady` method using the given `once` method
 
 ### Usage
@@ -64,11 +64,4 @@ const domReady = domReadyBuilder();
 // Designated event binder method
 const on = (elm, evt, handler) => elm.addEventListener(evt, handler, false); 
 const domReady = domReadyBuilder(on);
-
-// Designated event remover method
-const off = (elm, evt, handler) => elm.removeEventListener(evt, handler, false); 
-const domReady = domReadyBuilder(null, off);
-
-// Designated event binder and remover methods
-const domReady = domReadyBuilder(on, off);
 ```
