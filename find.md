@@ -17,6 +17,8 @@ Methods to select DOM Elements from a selector
 - `:comment` All HTML comments
 - `:text` All text nodes
 
+<br><br>
+
 ## find(selector[, elm])
 
 Takes a selector and determines the correct method to find matching DOM elements in the DOM.
