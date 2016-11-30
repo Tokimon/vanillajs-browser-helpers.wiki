@@ -1,4 +1,4 @@
-## prepend(elm, insertElm)
+# prepend(elm, insertElm)
 
 Prepend HTML Element or plain HTML to the beginning of a given HTML Element
 
