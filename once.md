@@ -66,16 +66,15 @@ Useful if you want to use other `on` or `off` methods
 
 ```javascript
 import { onceBuilder } from 'vanillajs-browser-helpers/once';
+import { on, off } from 'vanillajs-browser-helpers/eventPlus';
 
 // No arguments
 const once = onceBuilder();
 
 // Designated event binder method
-const on = (elm, evt, handler) => elm.addEventListener(evt, handler, false); 
 const once = onceBuilder(on);
 
 // Designated event remover method
-const off = (elm, evt, handler) => elm.removeEventListener(evt, handler, false); 
 const once = onceBuilder(null, off);
 
 // Designated event binder and remover methods
