@@ -25,7 +25,7 @@ Bind event handler for one or more event names (space separated).
 ### Parameters
 
 - _elm_ (HTMLElement) - DOM element to bind the event to
-- _eventNames_ (String|Array<String>) - Event names to bind the handler to
+- _eventNames_ (String|Array\<String\>) - Event names to bind the handler to
 - _delegation_ (String) - _[optional]_ CSS Selector that matches the element(s) to delegate the event to
 - _handler_ (Function) - Handler to bind to the event
 - **returns** (HTMLElement) - The `elm` DOM element
@@ -74,7 +74,7 @@ In order to remove all handlers on the element, all handlers must have been boun
 ### Parameters
 
 - _elm_ (HTMLElement) - HTML Element to bind the event to
-- _eventNames_ (String|Array<String>) - _[optional]_ Event names to remove from the DOM element
+- _eventNames_ (String|Array\<String\>) - _[optional]_ Event names to remove from the DOM element
 - _delegation_ (String) - _[optional]_ Delegation selector to remove
 - _handler_ (Function) - _[optional]_ Handler to remove from the event
 - **returns** (Number) - The `elm` DOM element
