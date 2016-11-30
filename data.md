@@ -11,20 +11,32 @@ Get/set the value of a 'data-' attribute on a given DOM Element
 
 ### Usage
 
+**Get value**
+
 ```javascript
 import data from 'vanillajs-browser-helpers/data';
 
 // Get value of a data attribute
 const value = data(element, 'name');
+
 // use camelCase
-const value = data(element, 'longName');
+const value = data(element, 'camelCaseName');
+
 // or dashed
-const value = data(element, 'long-name');
+const value = data(element, 'dashed-name');
+```
+
+**Set value**
+
+```javascript
+import data from 'vanillajs-browser-helpers/data';
 
 // Set value of a data attribute
 const oldValue = data(element, 'name', 'value');
+
 // use camelCase
-const oldValue = data(element, 'longName', 'value');
+const oldValue = data(element, 'camelCaseName', 'value');
+
 // or dashed
-const oldValue = data(element, 'long-name', 'value');
+const oldValue = data(element, 'dashed-name', 'value');
 ```
