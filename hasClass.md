@@ -24,8 +24,10 @@ import hasClass from 'vanillajs-browser-helpers/hasClass';
 
 // Has the class
 hasClass(element, 'my-class');
+
 // Has all of these classes (as space separated string)
 hasClass(element, 'my-class my-second-class my-nth-class');
+
 // Has all of these classes (as array)
 hasClass(element, ['my-class', 'my-second-class', 'my-nth-class']);
 ```
@@ -37,6 +39,7 @@ import hasClass from 'vanillajs-browser-helpers/hasClass';
 
 // Has any of these classes (as space separated string)
 hasClass(element, 'my-class my-second-class my-nth-class', true);
+
 // Has any of these classes (as array)
 hasClass(element, ['my-class', 'my-second-class', 'my-nth-class'], true);
 ```
@@ -59,6 +62,7 @@ import { hasAnyClass } from 'vanillajs-browser-helpers/hasClass';
 
 // Has any of these classes (as space separated string)
 hasAnyClass (element, 'my-class my-second-class my-nth-class');
+
 // Has any of these classes (as array)
 hasAnyClass (element, ['my-class', 'my-second-class', 'my-nth-class']);
 ```
