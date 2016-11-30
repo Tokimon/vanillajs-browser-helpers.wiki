@@ -17,8 +17,10 @@ import toggleClass from 'vanillajs-browser-helpers/toggleClass';
 
 // Toggle a class
 toggleClass(element, 'my-class');
+
 // Toggle multiple classes (as space separated string)
 toggleClass(element, 'my-class my-second-class my-nth-class');
+
 // Toggle multiple classes (as array)
 toggleClass(element, ['my-class', 'my-second-class', 'my-nth-class']);
 ```
@@ -30,8 +32,10 @@ import toggleClass from 'vanillajs-browser-helpers/toggleClass';
 
 // Remove a class
 toggleClass(element, 'my-class', false);
+
 // Remove multiple classes (as space separated string)
 toggleClass(element, 'my-class my-second-class my-nth-class', false);
+
 // Remove multiple classes (as array)
 toggleClass(element, ['my-class', 'my-second-class', 'my-nth-class'], false);
 ```
@@ -43,8 +47,10 @@ import toggleClass from 'vanillajs-browser-helpers/toggleClass';
 
 // Add a class
 toggleClass(element, 'my-class', true);
+
 // Add multiple classes (as space separated string)
 toggleClass(element, 'my-class my-second-class my-nth-class', true);
+
 // Add multiple classes (as array)
 toggleClass(element, ['my-class', 'my-second-class', 'my-nth-class'], true);
 ```
