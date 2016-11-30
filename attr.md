@@ -12,7 +12,7 @@ Get/set the value of an attribute on a given HTML Element
 ### Usage
 
 ```javascript
-import attr from 'vanillajs-helpers/attr';
+import attr from 'vanillajs-browser-helpers/attr';
 
 // Get attribute value
 const title = attr(element, 'title');
