@@ -1,9 +1,9 @@
 # toggleClass(elm, ...classNames)
 
-Toggles one or multiple class names to a HTML Element.
+Toggles one or multiple class names to a DOM Element.
 
 ### Parameters
-- _elm_ (HTMLElement) - HTML Element to toggle class names from
+- _elm_ (HTMLElement) - DOM Element to toggle class names from
 - _classNames_ (String) - Class names to remove (each as an argument)
 
 ### Usage
