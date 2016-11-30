@@ -1,6 +1,6 @@
 **Methods exported**
 
-- [domReady](#domready-handler)
+- [domReady](#domreadyhandler)
 - [domReadyBuilder](#domreadybuilderon-off)
 
 <br><br>
