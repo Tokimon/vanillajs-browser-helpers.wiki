@@ -11,7 +11,7 @@ Takes a selector and determines the correct method to find matching DOM elements
 
 ### Parameters
 
-- _queries_ (String) - CSS query selector to find elements from
+- _queries_ (String|Array\<String\>) - CSS query selectors to find elements from
 - _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
 - **returns** (Array<HTMLElement>|HTMLElement|NULL) - The found element(s) or null
 
@@ -41,6 +41,15 @@ const elements = find('.some-class');
 const elements = find('.some-class', element);
 ```
 
+**Multiple queries**
+
+```javascript
+import find from 'vanillajs-browser-helpers/find';
+
+const elements = find('.some-class, .another .selector');
+const elements = find(['.some-class', '.another .selector']);
+```
+
 **Wildcards**
 
 ```javascript
@@ -61,7 +70,7 @@ Same as `find`, but only returns the first found element.
 
 ### Parameters
 
-- _queries_ (String|Array<String>) - CSS query selector to find elements from
+- _queries_ (String|Array\<String\>) - CSS query selector to find elements from
 - _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
 - **returns** (HTMLElement|NULL) - The found element(s) or null
 
