@@ -54,7 +54,7 @@ element.removeEventListener('click', onceHandler, false);
 
 Build an event binder that will bind event handlers that are triggered only once.
 Useful if you want to use other `on` or `off` methods
-(fx [[eventPlus.on|eventPlus#onelm-eventnames-delegation-handler]]/[[eventPlus.off|eventPlus#offelm-eventnames-delegation-handler]])
+(fx eventPlus[[.on|eventPlus#onelm-eventnames-delegation-handler]]/[[.off|eventPlus#offelm-eventnames-delegation-handler]])
 
 ### Parameters
 
