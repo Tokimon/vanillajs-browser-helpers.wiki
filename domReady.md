@@ -57,11 +57,11 @@ Build an event binder that will bind event handlers to when the DOM is loaded an
 
 ```javascript
 import { domReadyBuilder } from 'vanillajs-browser-helpers/domReady';
+import { on } from 'vanillajs-browser-helpers/eventPlus';
 
 // No arguments
 const domReady = domReadyBuilder();
 
-// Designated event binder method
-const on = (elm, evt, handler) => elm.addEventListener(evt, handler, false); 
+// Designated event binder method 
 const domReady = domReadyBuilder(on);
 ```
