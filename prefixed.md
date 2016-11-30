@@ -1,0 +1,16 @@
+## prefixed(str)
+
+Adds vendor prefixes to a string.
+
+### Parameters
+
+- _str_ (String) - The string to add vendor prefixes to
+- **returns** (Array\<String\>) - An array of the string with prefixes
+
+### Usage
+
+```javascript
+import prefixed from 'vanillajs-helpers/prefixed';
+
+prefixed('matches'); // -> ['webkitMatches', 'mozMatches', 'msMatches', 'oMatches']
+```
