@@ -1,4 +1,4 @@
-## after(elm, insertElm)
+# after(elm, insertElm)
 
 Inserts HTML Element or plain HTML after a given HTML Element
 
