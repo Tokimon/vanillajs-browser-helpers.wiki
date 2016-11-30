@@ -1,4 +1,4 @@
-## visible(elm)
+# visible(elm)
 
 Test if a given HTML element is visible.
 
