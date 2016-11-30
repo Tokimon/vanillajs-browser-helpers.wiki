@@ -9,8 +9,6 @@ Find the children of a given HTML Element
 
 ### Usage
 
-Inclusion
-
 ```javascript
 import children from 'vanillajs-browser-helpers/children';
 
