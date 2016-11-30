@@ -5,7 +5,7 @@
 
 <br><br>
 
-## hasClass(elm, classNames[, any])
+# hasClass(elm, classNames[, any])
 
 Does all (or any) of the listed class names exist in the DOM elements list of class names
 
@@ -43,7 +43,7 @@ hasClass(element, ['my-class', 'my-second-class', 'my-nth-class'], true);
 
 <br><br>
 
-## hasAnyClass(elm, classNames)
+# hasAnyClass(elm, classNames)
 
 Short cut method for `hasClass(elm, classNames, true)`;
 
