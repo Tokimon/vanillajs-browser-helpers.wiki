@@ -12,7 +12,7 @@ Bind a single or multiple event handlers for one or more event names on a DOM el
 ### Usage
 
 ```javascript
-import { on } from 'vanillajs-browser-helpers/event';
+import on from 'vanillajs-browser-helpers/on';
 
 // Single event
 on(element, 'click', (e) => { /* do stuff */ });
