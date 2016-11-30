@@ -5,13 +5,13 @@
 
 <br><br>
 
-# domReady(cb)
+# domReady(handler)
 
 Execute a given function once the document has finished loading.
 
 ### Parameters
 
-- _cb_ (Function) - Function to execute once the document has finished loading
+- _handler_ (Function) - Function to execute once the document has finished loading
 - **returns** (Function) - The 'once' event handler (so it may be removed again)
 
 ### Usage
@@ -51,7 +51,7 @@ Build an event binder that will bind event handlers to when the DOM is loaded an
 
 - _on_ (Function) - _[optional]_ Event binder method (fallback to [[on|on]])
 - _off_ (Function) - _[optional]_ Event remover method (fallback to [[off|off]])
-- **returns** (Function) - DOM Ready event binder
+- **returns** (Function) - The `domReady` method using the given `once` method
 
 ### Usage
 
