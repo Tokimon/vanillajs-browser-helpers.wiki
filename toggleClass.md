@@ -10,6 +10,8 @@ Toggles one or multiple class names to a DOM Element.
 
 ### Usage
 
+**toggling**
+
 ```javascript
 import toggleClass from 'vanillajs-browser-helpers/toggleClass';
 
@@ -19,8 +21,12 @@ toggleClass(element, 'my-class');
 toggleClass(element, 'my-class my-second-class my-nth-class');
 // Toggle multiple classes (as array)
 toggleClass(element, ['my-class', 'my-second-class', 'my-nth-class']);
+```
 
-// -- With force = false ---
+**Force removal**
+
+```javascript
+import toggleClass from 'vanillajs-browser-helpers/toggleClass';
 
 // Remove a class
 toggleClass(element, 'my-class', false);
@@ -28,8 +34,12 @@ toggleClass(element, 'my-class', false);
 toggleClass(element, 'my-class my-second-class my-nth-class', false);
 // Remove multiple classes (as array)
 toggleClass(element, ['my-class', 'my-second-class', 'my-nth-class'], false);
+```
 
-// -- With force = true ---
+**Force adding**
+
+```javascript
+import toggleClass from 'vanillajs-browser-helpers/toggleClass';
 
 // Add a class
 toggleClass(element, 'my-class', true);
