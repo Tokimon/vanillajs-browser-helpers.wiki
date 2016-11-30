@@ -1,4 +1,4 @@
-## removeClass(elm, ...classNames)
+# removeClass(elm, ...classNames)
 
 Removes one or multiple class names to a HTML Element.
 
