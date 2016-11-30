@@ -14,6 +14,7 @@ import removeClass from 'vanillajs-browser-helpers/removeClass';
 
 // Remove a class
 removeClass(element, 'my-class');
+
 // Remove multiple classes
 removeClass(element, 'my-class', 'my-second-class', 'my-nth-class');
 ```
