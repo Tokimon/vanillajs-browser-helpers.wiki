@@ -10,9 +10,9 @@ Convert HTML into DOM node(s)
 ### Usage
 
 ```javascript
-import htmlToDom from 'vanillajs-helpers/htmlToDom';
+import toDOM from 'vanillajs-browser-helpers/toDOM';
 
 // Convert to HTML element
-const p = htmlToDom('<p><a href="#"><span>Convert to HTML element</span></a></p>');
+const p = toDOM('<p><a href="#"><span>Convert to HTML element</span></a></p>');
 p.firstChild; // -> <a href="#">..</a>
 ```
