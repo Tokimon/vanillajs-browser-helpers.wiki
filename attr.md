@@ -1,4 +1,4 @@
-## attr(elm, attrName[, value])
+# attr(elm, attrName[, value])
 
 Get/set the value of an attribute on a given HTML Element
 
