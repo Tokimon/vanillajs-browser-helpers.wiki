@@ -52,7 +52,7 @@ element.removeEventListener('click', delegateHandler, false);
 
 <br><br>
 
-# delegateBuilder([on[, off]])
+# delegateBuilder([on])
 
 Build an event binder that will bind event handlers that are triggered only once.
 Useful if you want to use other `on` or `off` methods.
@@ -60,7 +60,6 @@ Useful if you want to use other `on` or `off` methods.
 ### Parameters
 
 - _on_ (Function) - _[optional]_ Event binder method (fallback to  [[on|on]])
-- _off_ (Function) - _[optional]_ Event remover method (fallback to  [[off|off]])
 - **returns** (Function) - The delegate event binder
 
 ### Usage
@@ -74,13 +73,6 @@ const delegate = delegateBuilder();
 // Designated event binder method
 const on = (elm, evt, handler) => elm.addEventListener(evt, handler, false); 
 const delegate = delegateBuilder(on);
-
-// Designated event remover method
-const off = (elm, evt, handler) => elm.removeEventListener(evt, handler, false); 
-const delegate = delegateBuilder(null, off);
-
-// Designated event binder and remover methods
-const delegate = delegateBuilder(on, off);
 ```
 
 <br><br>
