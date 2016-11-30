@@ -1,4 +1,4 @@
-# off(elm, eventNames[, data])
+# trigger(elm, eventNames[, data])
 
 Trigger one or more events on a DOM element.
 
@@ -11,12 +11,29 @@ Trigger one or more events on a DOM element.
 
 ### Usage
 
+**Trigger event**
+
 ```javascript
-import off from 'vanillajs-browser-helpers/off';
+import trigger from 'vanillajs-browser-helpers/trigger';
 
 // Single event
-off(element, 'click', (e) => { /* your already bound handler */ });
+trigger(element, 'click');
 
 // Multiple events
-off(element, 'click mouseenter mouseleave', (e) => { /* your already bound handler */ });
+trigger(element, 'click mouseenter mouseleave');
+```
+
+**Trigger event with data**
+
+```javascript
+import trigger from 'vanillajs-browser-helpers/trigger';
+
+// Single event
+trigger(element, 'click', { key: 'value' });
+
+// Multiple events
+trigger(element, 'click mouseenter mouseleave', { key: 'value' });
+
+// Data can be read on the event object via:
+// e.detail
 ```
