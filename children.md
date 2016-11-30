@@ -12,7 +12,7 @@ Find the children of a given HTML Element
 Inclusion
 
 ```javascript
-import children from 'vanillajs-helpers/children';
+import children from 'vanillajs-browser-helpers/children';
 
 const elementChildren = children(element);
 ```
