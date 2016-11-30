@@ -16,6 +16,7 @@ import attr from 'vanillajs-browser-helpers/attr';
 
 // Get attribute value
 const title = attr(element, 'title');
+
 // Set attribute value
 const oldTitle = attr(element, 'title', 'my new title');
 ```
