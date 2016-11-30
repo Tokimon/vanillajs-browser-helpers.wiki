@@ -1,5 +1,14 @@
 Collection of more advanced event binding methods, using an inner cache to keep track of bound events.
 
+**Exported methods**
+
+- [on](#onelm-eventnames-delegation-handler)
+- [off](#offelm-eventnames-delegation-handler)
+- [getEvents](#geteventselm)
+- [eventListId](#eventlistidelm)
+
+<br>
+
 **Supported techniques:**
 
 - Binding/unbinding of events
@@ -8,13 +17,6 @@ Collection of more advanced event binding methods, using an inner cache to keep 
 - Remove all event listeners on an element
 - Event namespacing
 - Bind multiple events simultaneously
-
-**Exported methods**
-
-- [on](#onelm-eventnames-delegation-handler)
-- [off](#offelm-eventnames-delegation-handler)
-- [getEvents](#geteventselm)
-- [eventListId](#eventlistidelm)
 
 <br>
 
