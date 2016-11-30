@@ -1,21 +1,11 @@
 Methods to select DOM Elements from a selector
 
-## find(selector[, elm])
-
-Takes a selector and determines the correct method to find matching DOM elements in the DOM.
-
 **Supported features**
 - Wildcards
 - Multiple queries
 - Automatically chooses the optimal selector method
 
-### Parameters
-
-- _queries_ (String|Array\<String\>) - CSS query selectors to find elements from
-- _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
-- **returns** (Array<HTMLElement>|HTMLElement|NULL) - The found element(s) or null
-
-### Wildcards
+**Wildcards**
 - `:stylesheet` All stylesheets in the DOM
 - `:input` All input fields in the DOM (input (excluded those in `:button`), select and textarea)
 - `:input-text` All text type inputs (text, email, password, search, url, tel and textarea)
@@ -26,6 +16,16 @@ Takes a selector and determines the correct method to find matching DOM elements
 - `:button` All buttons (button, submit, reset, image)
 - `:comment` All HTML comments
 - `:text` All text nodes
+
+## find(selector[, elm])
+
+Takes a selector and determines the correct method to find matching DOM elements in the DOM.
+
+### Parameters
+
+- _queries_ (String|Array\<String\>) - CSS query selectors to find elements from
+- _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
+- **returns** (Array<HTMLElement>|HTMLElement|NULL) - The found element(s) or null
 
 ### Usage
 
