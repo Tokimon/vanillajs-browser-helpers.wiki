@@ -1,3 +1,8 @@
+## Methods exported
+
+- [hasClass](#hasclasselm-classnames-any)
+- [hasAnyClass]((#hasanyclasselm-classnames))
+
 ## hasClass(elm, classNames[, any])
 
 Does all (or any) of the listed class names exist in the DOM elements list of class names
