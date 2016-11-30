@@ -1,4 +1,4 @@
-## before(elm, insertElm)
+# before(elm, insertElm)
 
 Inserts HTML Element or plain HTML before a given HTML Element
 
