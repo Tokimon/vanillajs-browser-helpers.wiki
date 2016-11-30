@@ -10,7 +10,7 @@ Inserts HTML Element or plain HTML before a given HTML Element
 ### Usage
 
 ```javascript
-import before from 'vanillajs-helpers/before';
+import before from 'vanillajs-browser-helpers/before';
 
 // Insert HTML before a HTML Element
 before(element, '<p>This is inserted after the element</p>');
