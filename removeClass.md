@@ -1,9 +1,9 @@
 # removeClass(elm, ...classNames)
 
-Removes one or multiple class names to a HTML Element.
+Removes one or multiple class names to a DOM Element.
 
 ### Parameters
-- _elm_ (HTMLElement) - HTML Element to remove class names from
+- _elm_ (HTMLElement) - DOM Element to remove class names from
 - _classNames_ (String) - Class names to remove (each as an argument)
 
 ### Usage
