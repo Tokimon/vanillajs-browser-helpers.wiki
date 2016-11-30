@@ -1,4 +1,4 @@
-## invisible(elm)
+# invisible(elm)
 
 Test if a given HTML element is invisible.
 
