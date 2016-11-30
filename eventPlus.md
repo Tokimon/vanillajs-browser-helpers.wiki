@@ -7,8 +7,6 @@ Collection of more advanced event binding methods, using an inner cache to keep 
 - [getEvents](#geteventselm)
 - [eventListId](#eventlistidelm)
 
-<br>
-
 **Supported techniques:**
 
 - Binding/unbinding of events
