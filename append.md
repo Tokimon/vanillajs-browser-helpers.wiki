@@ -10,7 +10,7 @@ Append HTML Element or plain HTML to the end of a given HTML Element
 ### Usage
 
 ```javascript
-import append from 'vanillajs-helpers/append';
+import append from 'vanillajs-browser-helpers/append';
 
 // Append HTML
 append(element, '<p>This is inserted after the element</p>');
