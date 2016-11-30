@@ -4,7 +4,7 @@ Finds the current position of a HTML Element or window.
 
 ### Parameters
 
-- _elm_ (HTMLElement) - [default=window] The HTML element (or window) to find the position ofdocument
+- _elm_ (HTMLElement) - [default=window] The HTML element (or window) to find the position of
 - **returns** (Object) - Object describing the position of an element
   - _.top_ (Number) - The distance from the top relative to the document.
   - _.left_ (Number) - The distance from the left relative to the document.
