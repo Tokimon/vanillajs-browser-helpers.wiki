@@ -14,9 +14,11 @@ Bind a single or multiple single fire event handlers for one or more event names
 - _elm_ (HTMLElement) - DOM Element to bind the event to
 - _eventNames_ (String|Array<String>) - Space separated string of event names to bind the handler to
 - _handler_ (Function) - Handler to bind
-- **returns** (HTMLElement|NULL) - The DOM element given in `elm`
+- **returns** (Function) - The actual handler bound to the event, so it can be unbound
 
 ### Usage
+
+**Binding**
 
 ```javascript
 import once from 'vanillajs-browser-helpers/once';
@@ -26,6 +28,24 @@ once(element, 'click', (e) => { /* do stuff */ });
 
 // Multiple events
 once(element, 'click mouseenter mouseleave', (e) => { /* do stuff */ });
+```
+
+**removing**
+
+The actual bound handler is returned otherwise you cannot unbind the event handler if needed.
+
+```javascript
+import once from 'vanillajs-browser-helpers/once';
+
+// Single event
+const handler = (e) => { /* do stuff */ };
+const onceHandler = once(element, 'click', handler);
+
+// Won't work!
+element.removeEventListener('click', handler, false);
+
+// Works!
+element.removeEventListener('click', onceHandler, false);
 ```
 
 <br><br>
