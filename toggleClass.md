@@ -1,4 +1,4 @@
-## toggleClass(elm, ...classNames)
+# toggleClass(elm, ...classNames)
 
 Toggles one or multiple class names to a HTML Element.
 
