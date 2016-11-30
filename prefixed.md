@@ -10,7 +10,7 @@ Adds vendor prefixes to a string.
 ### Usage
 
 ```javascript
-import prefixed from 'vanillajs-helpers/prefixed';
+import prefixed from 'vanillajs-browser-helpers/prefixed';
 
 prefixed('matches'); // -> ['webkitMatches', 'mozMatches', 'msMatches', 'oMatches']
 ```
