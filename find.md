@@ -1,5 +1,9 @@
 Methods to select DOM Elements from a selector
 
+**Exported methods**
+- [find](#findqueries-elm)
+- [findOne](#findonequeries-elm)
+
 **Supported features**
 - Wildcards
 - Multiple queries
@@ -19,7 +23,7 @@ Methods to select DOM Elements from a selector
 
 <br><br>
 
-# find(selector[, elm])
+# find(queries[, elm])
 
 Takes a selector and determines the correct method to find matching DOM elements in the DOM.
 
