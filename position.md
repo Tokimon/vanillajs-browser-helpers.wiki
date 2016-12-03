@@ -7,12 +7,12 @@ Finds the current position of a HTML Element or window.
 - _`elm`_ (HTMLElement) - _[default=window]_ The HTML element (or window) to find the position of
 - **returns** (*PositionData*) - Object describing the position of an element
 
-**PositionData**
+**_PositionData_**
 - _Extends **Position**_ - Relative to the document.
 - **_`parent`_** (*Position*) - Postion relative to the offset parent.
 - **_`viewport`_** (*Position*) - Position relative to the viewport area.
 
-**Position**
+**_Position_**
 - _`top`_ (Number) - The distance from the top.
 - _`left`_ (Number) - The distance from the left.
 - _`right`_ (Number) - The distance from the right.
