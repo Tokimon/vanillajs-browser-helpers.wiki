@@ -7,7 +7,7 @@ Finds the current position of a DOM element or window.
 - _`elm`_ (HTMLElement) - [default=viewport] The DOM element (or window) to find the scroll position of
 - **returns** (*ScrollData*) - Object describing the position of an element
 
-**ScrollData**
+**_ScrollData_**
 - _`x`_ (Number) - The distance scrolled from the top.
 - _`xMax`_ (Number) - Max distance to scroll from the top.
 - _`y`_ (Number) - The distance scrolled from the left.
