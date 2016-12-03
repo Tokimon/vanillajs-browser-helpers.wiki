@@ -33,7 +33,7 @@ Takes a selector and determines the correct method to find matching DOM elements
 - _`elm`_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
 - **returns** (Array<HTMLElement>|HTMLElement|NULL) - The found element(s) or null
 
-### Usage
+## Usage
 
 **Basic usage**
 
@@ -80,7 +80,7 @@ Same as `find`, but only returns the first found element.
 - _`elm`_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
 - **returns** (HTMLElement|NULL) - The found element(s) or null
 
-### Usage
+## Usage
 
 ```javascript
 import { findOne } from 'vanillajs-browser-helpers/find';
