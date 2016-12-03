@@ -14,7 +14,7 @@ Determines whether the element is in the area of the viewport or not.
 - `left` (Boolean) -  Is the element to the left of the viewport area
 - `right` (Boolean) - Is the element to the right of the viewport area
 
-### Usage
+## Usage
 
 ```javascript
 import inView from 'vanillajs-browser-helpers/inView';
