@@ -59,7 +59,7 @@ Useful if you want to use other `on` or `off` methods.
 
 ### Parameters
 
-- _on_ (Function) - _[optional]_ Event binder method (fallback to  [[on|on]])
+- _`on`_ (Function) - _[optional]_ Event binder method (fallback to  [[on|on]])
 - **returns** (Function) - The delegate event binder
 
 ### Usage
@@ -83,8 +83,8 @@ Creates a function that triggers the given handler if the current event target m
 
 ### Parameters
 
-- _delegation_ (String) - CSS Selector that matches the element to delegate the event to
-- _handler_ (Function) - Handler to triger if delegation selector match
+- _`delegation`_ (String) - CSS Selector that matches the element to delegate the event to
+- _`handler`_ (Function) - Handler to triger if delegation selector match
 - **returns** (Function) - The delegate event handler
 
 ### Usage
