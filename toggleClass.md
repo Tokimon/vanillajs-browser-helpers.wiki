@@ -3,12 +3,12 @@
 Toggles one or multiple class names to a DOM Element.
 
 ### Parameters
-- _elm_ (HTMLElement) - DOM Element to toggle class names from
-- _classNames_ (String|Array\<String\>) - Class names to remove
-- _force_ (Boolean) - _[optional]_ Force removal (false) or adding (true)
+- _`elm`_ (HTMLElement) - DOM Element to toggle class names from
+- _`classNames`_ (String|Array\<String\>) - Class names to remove
+- _`force`_ (Boolean) - _[optional]_ Force removal (false) or adding (true)
 - **returns** (HTMLElement) - Returns element given in `elm`
 
-### Usage
+## Usage
 
 **toggling**
 
