@@ -1,4 +1,4 @@
-# removeElm(elm, insertElm)
+# removeElm(elm)
 
 Remove a given HTML Element from the DOM
 
