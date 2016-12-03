@@ -1,10 +1,10 @@
-## prefixed(str)
+# prefixed(str)
 
 Adds vendor prefixes to a string.
 
 ### Parameters
 
-- _str_ (String) - The string to add vendor prefixes to
+- _`str`_ (String) - The string to add vendor prefixes to
 - **returns** (Array\<String\>) - An array of the string with prefixes
 
 ### Usage
