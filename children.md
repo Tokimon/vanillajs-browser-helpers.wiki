@@ -1,11 +1,11 @@
 # children([elm])
 
-Find the children of a given HTML Element
+Find the children of a given DOM element
 
 ### Parameters
 
-- _`elm`_ (HTMLElement) - [default=body] The HTML Element to find children from
-- **returns** (Array\<HTMLElement\>) - List of found child HTML Elements
+- _`elm`_ (HTMLElement) - [default=body] The DOM element to find children from
+- **returns** (Array\<HTMLElement\>) - List of found child DOM elements
 
 ### Usage
 
