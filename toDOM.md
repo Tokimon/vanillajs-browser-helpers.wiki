@@ -1,13 +1,13 @@
-## toDOM(html)
+# toDOM(html)
 
 Convert HTML into DOM node(s)
 
 ### Parameters
 
-- _html_ (String) - HTML string to transform into nodes
+- _`html`_ (String) - HTML string to transform into nodes
 - **returns** (Array\<HTMLElement\>) - DOM elements that the HTML represented
 
-### Usage
+## Usage
 
 ```javascript
 import toDOM from 'vanillajs-browser-helpers/toDOM';
