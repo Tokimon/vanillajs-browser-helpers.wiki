@@ -8,7 +8,7 @@ Append HTML Element or plain HTML to the end of a given HTML Element
 - _`insertElm`_ (String|HTMLElement) - HTML Element or String to append
 - **returns** (HTMLElement) - The appended element
 
-### Usage
+## Usage
 
 ```javascript
 import append from 'vanillajs-browser-helpers/append';
