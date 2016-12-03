@@ -5,15 +5,20 @@ Finds the size of a HTML Element or the window.
 ### Parameters
 
 - _elm_ (HTMLElement) - [default=viewport] The HTML element (or window) to find the size of
-- **returns** (Object) - Object describing the various sizes of an element
-  - _.width/.height_ (Number) - The width and height of the element including the border. For the viewport this will represent the width and height of the view area. For window it is the outer size of the window.
-  - _.innerWidth/.innerHeight_ (Number) - The width and height of the element without the border. For the viewport this will represent the width and height of the document. For window it is the inner size of the window (viewport area size).
-  - _.contentWidth/.contentHeight_ (Number) - The width and height of the content of the element. For window this represents the viewport content size.
+- **returns** (*ScrollData*) - Object describing the various sizes of an element
+
+**_ScrollData_**
+- _width_ (Number) - The total width of the element (with border etc.)
+- _height_ (Number) - The total height of the element (with border etc.)
+- _innerWidth_ (Number) - The width of the elements view area (without border etc.)
+- _innerHeight_ (Number) - The height of the elements view area (without border etc.)
+- _contentWidth_ (Number) - The width of content of the element
+- _contentHeight_ (Number) - The height of content of the element
 
 ## Usage
 
 ```javascript
-import size from 'vanillajs-helpers/size';
+import size from 'vanillajs-browser-helpers/size';
 
 // The viewport size
 size();
