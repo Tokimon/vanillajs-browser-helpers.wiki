@@ -9,7 +9,7 @@ Bind a handler to one or more event names on a DOM element.
 - _`handler`_ (Function) - Handler to bind
 - **returns** (HTMLElement|NULL) - The DOM element given in `elm`
 
-### Usage
+## Usage
 
 ```javascript
 import on from 'vanillajs-browser-helpers/on';
