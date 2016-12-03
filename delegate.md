@@ -12,10 +12,10 @@ Bind a delegated event handler for one or more event names on a DOM element.
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM Element to bind the event to
-- _eventNames_ (String|Array\<String\>) - Event names to bind the handler to
-- _delegation_ (String) - CSS Selector that matches the element(s) to delegate the event to 
-- _handler_ (Function) - Handler to bind to the event
+- _`elm`_ (HTMLElement) - DOM element to bind the event to
+- _`eventNames`_ (String|Array\<String\>) - Event names to bind the handler to
+- _`delegation`_ (String) - CSS Selector that matches the element(s) to delegate the event to 
+- _`handler`_ (Function) - Handler to bind to the event
 - **returns** (Function) - The actual delegation event handler (so it may be removed again)
 
 ### Usage
