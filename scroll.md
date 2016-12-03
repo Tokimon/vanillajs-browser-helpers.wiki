@@ -1,4 +1,4 @@
-## scroll([elm])
+# scroll([elm])
 
 Finds the current position of a DOM element or window.
 
