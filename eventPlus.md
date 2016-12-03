@@ -161,13 +161,15 @@ import { getEvents } from 'vanillajs-browser-helpers/eventPlus';
 
 const events = getEvents(element);
 
-// would produce something like:
-// {
-//   click: {
-//     handlers: [...]
-//     delegates: [...]
-//   }
-// }
+/**
+would produce something like:
+{
+  click: {
+    handlers: [...]
+    delegates: [...]
+  }
+}
+**/
 ```
 
 <br><br>
