@@ -18,7 +18,7 @@ Bind a delegated event handler for one or more event names on a DOM element.
 - _`handler`_ (Function) - Handler to bind to the event
 - **returns** (Function) - The actual delegation event handler (so it may be removed again)
 
-### Usage
+## Usage
 
 **Binding**
 
