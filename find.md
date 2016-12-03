@@ -19,14 +19,14 @@ Methods to select DOM Elements from a selector
 
 <br><br>
 
-## find(selector[, elm])
+# find(selector[, elm])
 
 Takes a selector and determines the correct method to find matching DOM elements in the DOM.
 
 ### Parameters
 
-- _queries_ (String|Array\<String\>) - CSS query selectors to find elements from
-- _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
+- _`queries`_ (String|Array\<String\>) - CSS query selectors to find elements from
+- _`elm`_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
 - **returns** (Array<HTMLElement>|HTMLElement|NULL) - The found element(s) or null
 
 ### Usage
@@ -66,14 +66,14 @@ const checkboxes = find(':checkbox', element);
 
 <br><br>
 
-## findOne(queries[, elm])
+# findOne(queries[, elm])
 
 Same as `find`, but only returns the first found element. 
 
 ### Parameters
 
-- _queries_ (String|Array\<String\>) - CSS query selector to find elements from
-- _elm_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
+- _`queries`_ (String|Array\<String\>) - CSS query selector to find elements from
+- _`elm`_ (HTMLElement) - _[optional=document]_ The DOM Element from where to start the search
 - **returns** (HTMLElement|NULL) - The found element(s) or null
 
 ### Usage
