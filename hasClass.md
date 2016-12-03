@@ -15,7 +15,7 @@ Does all (or any) of the listed class names exist in the DOM elements list of cl
 - _`any`_ (Boolean) - _[optional]_ Test if at least one class name exist
 - **returns** - All/any of the class names listed were found in the elements list of class names
 
-### Usage
+## Usage
 
 **Has ALL of the given class names**
 
@@ -55,7 +55,7 @@ Short cut method for `hasClass(elm, classNames, true)`;
 - _`classNames`_ (String) - Class names to remove (each as an argument)
 - **returns** - Any of the class names listed were found in the elements list of class names
 
-### Usage
+## Usage
 
 ```javascript
 import { hasAnyClass } from 'vanillajs-browser-helpers/hasClass';
