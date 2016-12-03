@@ -4,7 +4,7 @@ Test if a given HTML element is technically hidden ('display:none' or 'visibilit
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM element to test
+- _`elm`_ (HTMLElement) - DOM element to test
 - **returns** (Boolean) - Is the element technically hidden or not
 
 ### Usage
