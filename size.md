@@ -5,9 +5,9 @@ Finds the size of a HTML Element or the window.
 ### Parameters
 
 - _elm_ (HTMLElement) - [default=viewport] The HTML element (or window) to find the size of
-- **returns** (*ScrollData*) - Object describing the various sizes of an element
+- **returns** (*SizeData*) - Object describing the various sizes of an element
 
-**_ScrollData_**
+**_SizeData_**
 - _width_ (Number) - The total width of the element (with border etc.)
 - _height_ (Number) - The total height of the element (with border etc.)
 - _innerWidth_ (Number) - The width of the elements view area (without border etc.)
