@@ -8,7 +8,7 @@ Inserts HTML Element or plain HTML before a given HTML Element
 - _`insertElm`_ (String|HTMLElement) - DOM element or HTML to insert
 - **returns** (HTMLElement) - The inserted element
 
-### Usage
+## Usage
 
 ```javascript
 import before from 'vanillajs-browser-helpers/before';
