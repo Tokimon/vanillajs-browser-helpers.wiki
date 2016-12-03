@@ -4,8 +4,9 @@ Inserts HTML Element or plain HTML after a given HTML Element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - The HTML Element to insert after
-- _insertElm_ (String|HTMLElement) - HTML Element or HTML to insert
+- _`elm`_ (HTMLElement) - The HTML Element to insert after
+- _`insertElm`_ (String|HTMLElement) - HTML Element or HTML to insert
+- **returns** (HTMLElement) - The inserted element
 
 ### Usage
 
