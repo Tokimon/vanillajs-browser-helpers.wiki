@@ -8,12 +8,15 @@ Finds the current position of a HTML Element or window.
 - **returns** (*PositionData*) - Object describing the position of an element
 
 **PositionData**
+- _Extends **Position**_
+- **_`parent`_** (*Position*) - Postion relative to the offset parent.
+- **_`viewport`_** (*Position*) - Position relative to the viewport area.
+
+**Position**
 - _`top`_ (Number) - The distance from the top relative to the document.
 - _`left`_ (Number) - The distance from the left relative to the document.
 - _`right`_ (Number) - The distance from the right relative to the document.
 - _`bottom`_ (Number) - The distance from the bottom relative to the document.
-- **_`parent`_** (*PositionData*) - Postion relative to the offset parent.
-- **_`viewport`_** (*PositionData*) - Position relative to the viewport area.
 
 ## Usage
 
