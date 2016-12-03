@@ -4,10 +4,10 @@ Test if a given HTML element is visible.
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM element to test
+- _`elm`_ (HTMLElement) - DOM element to test
 - **returns** (Boolean) - Is the element visible for the user
 
-### Usage
+## Usage
 
 ```javascript
 import visible from 'vanillajs-browser-helpers/visible';
