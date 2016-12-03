@@ -3,11 +3,11 @@
 Removes one or multiple class names to a DOM Element.
 
 ### Parameters
-- _elm_ (HTMLElement) - DOM Element to remove class names from
-- _classNames_ (String) - Class names to remove (each as an argument)
+- _`elm`_ (HTMLElement) - DOM Element to remove class names from
+- _`classNames`_ (String) - Class names to remove (each as an argument)
 - **returns** (HTMLElement) - Returns element given in `elm`
 
-### Usage
+## Usage
 
 ```javascript
 import removeClass from 'vanillajs-browser-helpers/removeClass';
