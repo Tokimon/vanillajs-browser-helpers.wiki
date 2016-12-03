@@ -9,7 +9,7 @@ Get/set the value of an attribute on a given HTML Element
 - _`value`_ (String|Number) - _[optional]_ Value to insert into the attribute
 - **returns** (String) - Data found in the attribute (the old value if `value` is defined)
 
-### Usage
+## Usage
 
 ```javascript
 import attr from 'vanillajs-browser-helpers/attr';
