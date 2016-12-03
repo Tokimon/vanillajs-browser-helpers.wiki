@@ -4,8 +4,9 @@ Inserts HTML Element or plain HTML before a given HTML Element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - The HTML Element to insert `insertElm` before
-- _insertElm_ (String|HTMLElement) - HTML Element or HTML to insert
+- _`elm`_ (HTMLElement) - The DOM element to insert `insertElm` before
+- _`insertElm`_ (String|HTMLElement) - DOM element or HTML to insert
+- **returns** (HTMLElement) - The inserted element
 
 ### Usage
 
