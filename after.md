@@ -8,7 +8,7 @@ Inserts HTML Element or plain HTML after a given HTML Element
 - _`insertElm`_ (String|HTMLElement) - HTML Element or HTML to insert
 - **returns** (HTMLElement) - The inserted element
 
-### Usage
+## Usage
 
 ```javascript
 import after from 'vanillajs-browser-helpers/after';
