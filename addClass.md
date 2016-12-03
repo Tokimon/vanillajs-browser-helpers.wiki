@@ -7,7 +7,7 @@ Adds one or several class names to a HTML Element.
 - _`classNames`_ (String) - Class names to add (each as an argument)
 - **returns** (HTMLElement) - The given value of `elm`
 
-### Usage
+## Usage
 
 ```javascript
 import addClass from 'vanillajs-browser-helpers/addClass';
