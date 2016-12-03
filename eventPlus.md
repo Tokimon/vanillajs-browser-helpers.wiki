@@ -18,16 +18,16 @@ Collection of more advanced event binding methods, using an inner cache to keep 
 
 <br>
 
-## on(elm, eventNames[, delegation], handler)
+# on(elm, eventNames[, delegation], handler)
 
 Bind event handler for one or more event names (space separated).
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM element to bind the event to
-- _eventNames_ (String|Array\<String\>) - Event names to bind the handler to
-- _delegation_ (String) - _[optional]_ CSS Selector that matches the element(s) to delegate the event to
-- _handler_ (Function) - Handler to bind to the event
+- _`elm`_ (HTMLElement) - DOM element to bind the event to
+- _`eventNames`_ (String|Array\<String\>) - Event names to bind the handler to
+- _`delegation`_ (String) - _[optional]_ CSS Selector that matches the element(s) to delegate the event to
+- _`handler`_ (Function) - Handler to bind to the event
 - **returns** (HTMLElement) - The `elm` DOM element
 
 ### Usage
@@ -64,7 +64,7 @@ on(element, 'click.name.space', (e) => { /* do stuff */ });
 <br><br>
 
 
-## off(elm[, eventNames[, delegation][, handler]])
+# off(elm[, eventNames[, delegation][, handler]])
 
 Remove events for the given element. If no handler function is defined it removes all handlers for the given events. If no event names has been defined it removes all events bound to the element.
 
@@ -73,10 +73,10 @@ In order to remove all handlers on the element, all handlers must have been boun
 
 ### Parameters
 
-- _elm_ (HTMLElement) - HTML Element to bind the event to
-- _eventNames_ (String|Array\<String\>) - _[optional]_ Event names to remove from the DOM element
-- _delegation_ (String) - _[optional]_ Delegation selector to remove
-- _handler_ (Function) - _[optional]_ Handler to remove from the event
+- _`elm`_ (HTMLElement) - HTML Element to bind the event to
+- _`eventNames`_ (String|Array\<String\>) - _[optional]_ Event names to remove from the DOM element
+- _`delegation`_ (String) - _[optional]_ Delegation selector to remove
+- _`handler`_ (Function) - _[optional]_ Handler to remove from the event
 - **returns** (Number) - The `elm` DOM element
 
 ### Usage
@@ -142,7 +142,7 @@ off(element);
 <br><br>
 
 
-## getEvents(elm)
+# getEvents(elm)
 
 Find all bound events on a HTML element.
 
@@ -151,7 +151,7 @@ Only finds all handlers if they have been bound via the 'on' method included in 
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM element events are bound to
+- _`elm`_ (HTMLElement) - DOM element events are bound to
 - **returns** (Object) - Object containing all events bound to the element
 
 ### Usage
@@ -172,7 +172,7 @@ const events = getEvents(element);
 
 <br><br>
 
-## eventListId(elm)
+# eventListId(elm)
 
 Helper function to get the `eventlistid` from a HTML Element
 
@@ -181,7 +181,7 @@ Event caching uses this id that will be stored in `data-eventlistid` attribute (
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM element to get the ID from
+- _`elm`_ (HTMLElement) - DOM element to get the ID from
 - **returns** (String) - The elements event binding ID
 
 ### Usage
