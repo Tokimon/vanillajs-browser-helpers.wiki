@@ -8,7 +8,7 @@ Determines whether the element is in the area of the viewport or not.
 - _`threshold`_ (Number) - _[default=0]_ The distance to the edge of the viewport before the element is no longer considered visible in the viewport area
 - **returns** (Boolean|*PositionIndicator*) - If the element is in the viewport area it returns true, otherwise it returns an object with indications of where the element is compared to the viewport area.
 
-**PositionIndicator**
+**_PositionIndicator_**
 - `above` (Boolean) - Is the element above the viewport area
 - `below` (Boolean) - Is the element below the viewport area
 - `left` (Boolean) -  Is the element to the left of the viewport area
