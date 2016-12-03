@@ -11,7 +11,7 @@ Execute a given function once the document has finished loading.
 
 ### Parameters
 
-- _handler_ (Function) - Function to execute once the document has finished loading
+- _`handler`_ (Function) - Function to execute once the document has finished loading
 - **returns** (Function) - The 'once' event handler (so it may be removed again)
 
 ### Usage
@@ -50,7 +50,7 @@ Build an event binder that will bind event handlers to when the DOM is loaded an
 
 ### Parameters
 
-- _on_ (Function) - _[optional]_ Event binder method (fallback to [[on|on]])
+- _`on`_ (Function) - _[optional]_ Event binder method (fallback to [[on|on]])
 - **returns** (Function) - The `domReady` method using the given `once` method
 
 ### Usage
