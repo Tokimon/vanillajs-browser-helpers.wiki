@@ -4,7 +4,7 @@ Test if a given HTML element is invisible.
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM element to test
+- _`elm`_ (HTMLElement) - DOM element to test
 - **returns** (Boolean) - Is the element invisible
 
 ### Usage
