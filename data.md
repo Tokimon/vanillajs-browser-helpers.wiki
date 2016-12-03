@@ -9,7 +9,7 @@ Get/set the value of a 'data-' attribute on a given DOM element
 - _`value`_ (String|Number) - _[optional]_ Value to insert into the 'data-' attribute
 - **returns** {String} - Data found in the 'data-' attribute (or the old value if {value} is defined)
 
-### Usage
+## Usage
 
 **Get value**
 
