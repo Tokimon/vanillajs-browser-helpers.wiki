@@ -14,7 +14,7 @@ Execute a given function once the document has finished loading.
 - _`handler`_ (Function) - Function to execute once the document has finished loading
 - **returns** (Function) - The 'once' event handler (so it may be removed again)
 
-### Usage
+## Usage
 
 **Binding**
 
@@ -53,7 +53,7 @@ Build an event binder that will bind event handlers to when the DOM is loaded an
 - _`on`_ (Function) - _[optional]_ Event binder method (fallback to [[on|on]])
 - **returns** (Function) - The `domReady` method using the given `once` method
 
-### Usage
+## Usage
 
 ```javascript
 import { domReadyBuilder } from 'vanillajs-browser-helpers/domReady';
