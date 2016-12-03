@@ -4,8 +4,9 @@ Append HTML Element or plain HTML to the end of a given HTML Element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - The HTML Element to append to
-- _insertElm_ (String|HTMLElement) - HTML Element or String to append
+- _`elm`_ (HTMLElement) - The HTML Element to append to
+- _`insertElm`_ (String|HTMLElement) - HTML Element or String to append
+- **returns** (HTMLElement) - The appended element
 
 ### Usage
 
