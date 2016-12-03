@@ -9,10 +9,10 @@ Determines whether the element is in the area of the viewport or not.
 - **returns** (Boolean|InViewIndicator) - If the element is in the viewport area it returns true, otherwise it returns an object with indications of where the element is compared to the viewport area.
 
 **InViewIndicator**
-- `aboveView` (Boolean) - Is the element above the viewport area
-- `belowView` (Boolean) - Is the element below the viewport area
-- `leftOfView` (Boolean) -  Is the element to the left of the viewport area
-- `rightOfView` (Boolean) - Is the element to the right of the viewport area
+- `above` (Boolean) - Is the element above the viewport area
+- `below` (Boolean) - Is the element below the viewport area
+- `left` (Boolean) -  Is the element to the left of the viewport area
+- `right` (Boolean) - Is the element to the right of the viewport area
 
 ### Usage
 
@@ -24,8 +24,8 @@ inView(elm) === true; // -> true
 
 // Is not in the viewport area (below).
 const viewed = inView(elm);
-viewed.aboveView; // -> false
-viewed.leftOfView; // -> true
-viewed.rightOfView; // -> false
-viewed.belowView; // -> true
+viewed.above; // -> false
+viewed.left; // -> true
+viewed.right; // -> false
+viewed.below; // -> true
 ```
