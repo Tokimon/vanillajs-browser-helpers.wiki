@@ -7,7 +7,7 @@ Find the index of a DOM element amongst its siblings
 - _`elm`_ (HTMLElement) - DOM element to find the index of
 - **returns** (Number) - The index of `elm`
 
-### Usage
+## Usage
 
 ```javascript
 import elmIndex from 'vanillajs-browser-helpers/elmIndex';
