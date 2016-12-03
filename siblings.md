@@ -14,10 +14,10 @@ Get all sibling elements of a given HTML element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - HTML element to find siblings of
+- _`elm`_ (HTMLElement) - HTML element to find siblings of
 - **returns** (Array\<HTMLElement\>) - Collection of sibling elements
 
-### Usage
+## Usage
 
 ```javascript
 import siblings from 'vanillajs-browser-helpers/siblings';
@@ -33,10 +33,10 @@ Get the next sibling element of a given HTML element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - HTML element to find siblings of
+- _`elm`_ (HTMLElement) - HTML element to find siblings of
 - **returns** (HTMLElement) - Next sibling elements (or null)
 
-### Usage
+## Usage
 
 ```javascript
 import { next } from 'vanillajs-browser-helpers/siblings';
@@ -52,10 +52,10 @@ Get the previous sibling element of a given HTML element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - HTML element to find siblings of
+- _`elm`_ (HTMLElement) - HTML element to find siblings of
 - **returns** (HTMLElement) - Previous sibling elements (or null)
 
-### Usage
+## Usage
 
 ```javascript
 import { prev } from 'vanillajs-browser-helpers/siblings';
