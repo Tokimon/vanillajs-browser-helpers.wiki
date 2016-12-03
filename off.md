@@ -9,7 +9,7 @@ Remove a handler from one or more event names on a DOM element.
 - _`handler`_ (Function) - Handler to remove
 - **returns** (HTMLElement|NULL) - The DOM element given in `elm`
 
-### Usage
+## Usage
 
 ```javascript
 import off from 'vanillajs-browser-helpers/off';
