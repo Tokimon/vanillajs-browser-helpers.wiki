@@ -3,8 +3,8 @@
 Get/set the styling of a DOM element
 
 ### Parameters
-- _elm_ (HTMLElement) - DOM Element to get the style from
-- _style_ (Object) - _[optional]_ Styling to set on the element
+- _`elm_ (HTMLElement) - DOM element to get the style from
+- _`style`_ (Object) - _[optional]_ Styling to set on the element
 - **returns** {Object} - Current styling on the element
 
 ### Usage
