@@ -1,12 +1,12 @@
 # data(elm, dataName[, value])
 
-Get/set the value of a 'data-' attribute on a given DOM Element
+Get/set the value of a 'data-' attribute on a given DOM element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - The DOM Element to fetch the data from
-- _dataName_ (String) - Name of the 'data-' attribute to handle (eg. id -> data-id)
-- _value_ (String|Number) - _[optional]_ Value to insert into the 'data-' attribute
+- _`elm`_ (HTMLElement) - The DOM element to fetch the data from
+- _`dataName`_ (String) - Name of the 'data-' attribute to handle (eg. id -> data-id)
+- _`value`_ (String|Number) - _[optional]_ Value to insert into the 'data-' attribute
 - **returns** {String} - Data found in the 'data-' attribute (or the old value if {value} is defined)
 
 ### Usage
