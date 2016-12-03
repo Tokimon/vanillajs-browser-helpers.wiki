@@ -16,7 +16,7 @@ Bind a single or multiple single fire event handlers for one or more event names
 - _`handler`_ (Function) - Handler to bind
 - **returns** (Function) - The actual handler bound to the event, so it can be unbound
 
-### Usage
+## Usage
 
 **Binding**
 
@@ -62,7 +62,7 @@ Useful if you want to use other `on` or `off` methods
 - _`off`_ (Function) - _[optional]_ Event remover method (fallback to  [[off|off]])
 - **returns** (Function) - Once event binder
 
-### Usage
+## Usage
 
 ```javascript
 import { onceBuilder } from 'vanillajs-browser-helpers/once';
