@@ -62,7 +62,7 @@ Useful if you want to use other `on` or `off` methods.
 - _`on`_ (Function) - _[optional]_ Event binder method (fallback to  [[on|on]])
 - **returns** (Function) - The delegate event binder
 
-### Usage
+## Usage
 
 ```javascript
 import { delegateBuilder } from 'vanillajs-browser-helpers/delegate';
@@ -87,7 +87,7 @@ Creates a function that triggers the given handler if the current event target m
 - _`handler`_ (Function) - Handler to triger if delegation selector match
 - **returns** (Function) - The delegate event handler
 
-### Usage
+## Usage
 
 ```javascript
 import { delegateHandler } from 'vanillajs-browser-helpers/delegate';
