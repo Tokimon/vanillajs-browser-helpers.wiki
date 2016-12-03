@@ -30,7 +30,7 @@ Bind event handler for one or more event names (space separated).
 - _`handler`_ (Function) - Handler to bind to the event
 - **returns** (HTMLElement) - The `elm` DOM element
 
-### Usage
+## Usage
 
 **Basic Binding**
 
@@ -79,7 +79,7 @@ In order to remove all handlers on the element, all handlers must have been boun
 - _`handler`_ (Function) - _[optional]_ Handler to remove from the event
 - **returns** (Number) - The `elm` DOM element
 
-### Usage
+## Usage
 
 **Basic removal**
 
@@ -154,7 +154,7 @@ Only finds all handlers if they have been bound via the 'on' method included in 
 - _`elm`_ (HTMLElement) - DOM element events are bound to
 - **returns** (Object) - Object containing all events bound to the element
 
-### Usage
+## Usage
 
 ```javascript
 import { getEvents } from 'vanillajs-browser-helpers/eventPlus';
