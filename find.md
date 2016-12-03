@@ -91,3 +91,24 @@ const elements = findOne('.some-class');
 // Find all starting from given element
 const elements = findOne('.some-class', element);
 ```
+
+**Multiple queries**
+
+```javascript
+import { findOne } from 'vanillajs-browser-helpers/find';
+
+const elements = findOne('.some-class, .another .selector');
+const elements = findOne(['.some-class', '.another .selector']);
+```
+
+**Wildcards**
+
+```javascript
+import { findOne } from 'vanillajs-browser-helpers/find';
+
+// Find all
+const checkboxes = findOne(':checkbox');
+
+// Find all starting from given element
+const checkboxes = findOne(':checkbox', element);
+```
