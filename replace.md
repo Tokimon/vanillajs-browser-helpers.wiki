@@ -4,11 +4,11 @@ Replace a given DOM element with another DOM element or plain HTML string
 
 ### Parameters
 
-- _elm_ (HTMLElement) - The DOM element to replace
-- _replacement_ (HTMLElement|String) - DOM element or plain HTML string to replace `elm`
+- _`elm`_ (HTMLElement) - The DOM element to replace
+- _`replacement`_ (HTMLElement|String) - DOM element or plain HTML string to replace `elm`
 ' **returns** (HTMLElement) - The replaced `elm`
 
-### Usage
+## Usage
 
 ```javascript
 import replace from 'vanillajs-browser-helpers/replace';
