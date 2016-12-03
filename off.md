@@ -4,9 +4,9 @@ Remove a handler from one or more event names on a DOM element.
 
 ### Parameters
 
-- _elm_ (HTMLElement) - DOM Element to remove the event from
-- _eventNames_ (String|Array\<String\>) - Event names to remove the handler from
-- _handler_ (Function) - Handler to remove
+- _`elm`_ (HTMLElement) - DOM Element to remove the event from
+- _`eventNames`_ (String|Array\<String\>) - Event names to remove the handler from
+- _`handler`_ (Function) - Handler to remove
 - **returns** (HTMLElement|NULL) - The DOM element given in `elm`
 
 ### Usage
