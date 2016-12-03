@@ -4,7 +4,7 @@ Finds the current position of a HTML Element or window.
 
 ### Parameters
 
-- _`elm`_ (HTMLElement) - [default=window] The HTML element (or window) to find the position of
+- _`elm`_ (HTMLElement) - _[default=window]_ The HTML element (or window) to find the position of
 - **returns** (*PositionData*) - Object describing the position of an element
 
 **PositionData**
