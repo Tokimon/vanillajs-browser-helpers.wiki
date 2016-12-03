@@ -10,9 +10,9 @@
 Does all (or any) of the listed class names exist in the DOM elements list of class names
 
 ### Parameters
-- _elm_ (HTMLElement) - DOM Element to test
-- _classNames_ (String|Array\<String\>) - Class names to check
-- _any_ (Boolean) - _[optional]_ Test if at least one class name exist
+- _`elm`_ (HTMLElement) - DOM Element to test
+- _`classNames`_ (String|Array\<String\>) - Class names to check
+- _`any`_ (Boolean) - _[optional]_ Test if at least one class name exist
 - **returns** - All/any of the class names listed were found in the elements list of class names
 
 ### Usage
@@ -51,8 +51,8 @@ hasClass(element, ['my-class', 'my-second-class', 'my-nth-class'], true);
 Short cut method for `hasClass(elm, classNames, true)`;
 
 ### Parameters
-- _elm_ (HTMLElement) - DOM Element to test
-- _classNames_ (String) - Class names to remove (each as an argument)
+- _`elm`_ (HTMLElement) - DOM Element to test
+- _`classNames`_ (String) - Class names to remove (each as an argument)
 - **returns** - Any of the class names listed were found in the elements list of class names
 
 ### Usage
