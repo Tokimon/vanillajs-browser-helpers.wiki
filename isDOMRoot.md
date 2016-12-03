@@ -1,0 +1,3 @@
+# isDOMRoot
+
+**Description coming soon**
