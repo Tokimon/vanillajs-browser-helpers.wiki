@@ -1,0 +1,3 @@
+# isDOMDocument
+
+**Description coming soon**
