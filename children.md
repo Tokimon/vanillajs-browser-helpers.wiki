@@ -7,7 +7,7 @@ Find the children of a given DOM element
 - _`elm`_ (HTMLElement) - [default=body] The DOM element to find children from
 - **returns** (Array\<HTMLElement\>) - List of found child DOM elements
 
-### Usage
+## Usage
 
 ```javascript
 import children from 'vanillajs-browser-helpers/children';
