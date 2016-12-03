@@ -4,10 +4,10 @@ Remove a given HTML Element from the DOM
 
 ### Parameters
 
-- _elm_ (HTMLElement) - The DOM element to remove
+- _`elm`_ (HTMLElement) - The DOM element to remove
 - **returns** (HTMLElement) - The removed `elm`
 
-### Usage
+## Usage
 
 ```javascript
 import remove from 'vanillajs-browser-helpers/remove';
