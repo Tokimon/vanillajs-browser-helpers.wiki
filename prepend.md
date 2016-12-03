@@ -1,11 +1,12 @@
 # prepend(elm, insertElm)
 
-Prepend HTML Element or plain HTML to the beginning of a given HTML Element
+Prepend DOM element or plain HTML to the beginning of a given DOM element
 
 ### Parameters
 
-- _elm_ (HTMLElement) - The HTML Element to prepend into
-- _insertElm_ (String|HTMLElement) - HTML Element or String to prepend
+- _`elm`_ (HTMLElement) - The DOM element to prepend into
+- _`insertElm`_ (String|HTMLElement) - DOM element or String to prepend
+- **returns** (HTMLElement) - The inserted element
 
 ### Usage
 
