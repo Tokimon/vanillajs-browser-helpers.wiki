@@ -8,7 +8,7 @@ Prepend DOM element or plain HTML to the beginning of a given DOM element
 - _`insertElm`_ (String|HTMLElement) - DOM element or String to prepend
 - **returns** (HTMLElement) - The inserted element
 
-### Usage
+## Usage
 
 ```javascript
 import prepend from 'vanillajs-browser-helpers/prepend';
