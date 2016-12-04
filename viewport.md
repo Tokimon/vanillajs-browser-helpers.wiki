@@ -4,7 +4,7 @@ Get the current viewport element (scrolling element) of the current document.
 
 ### Parameters
 
-- _`doc`_ (Document) - [default=document] The document to find the viewport from (DOM element or window can also be used).
+- _`doc`_ (Document|Window|HTMLElement) - [default=document] Element to find the viewport element from.
 - **returns** (HTMLElement) - The viewport element.
 
 ## Usage
