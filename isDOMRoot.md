@@ -12,7 +12,6 @@ Is the given object root node of the DOM
 ```javascript
 import isDOMRoot from 'vanillajs-browser-helpers/isDOMRoot';
 
-// Basic
 isDOMRoot(document.body); // -> False
 isDOMRoot(document.documentElement); // -> true
 ```
