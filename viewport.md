@@ -1,3 +1,20 @@
-# viewport
+# viewport([doc])
 
-**Description coming soon**
+Get the current viewport element (scrolling element) of the current document.
+
+### Parameters
+
+- _`doc`_ (Document) - [default=document] The document to find the viewport from.
+- **returns** (HTMLElement) - The viewport element.
+
+## Usage
+
+```javascript
+import viewport from 'vanillajs-browser-helpers/viewport';
+
+// Current window
+const vp = viewport();
+
+// Specific frame
+const iframeVp = viewport(iFrame);
+```
