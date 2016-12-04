@@ -1,10 +1,10 @@
-# removeClass(elm, ...classNames)
+# removeClass(elm, classNames)
 
 Removes one or multiple class names to a DOM Element.
 
 ### Parameters
 - _`elm`_ (HTMLElement) - DOM Element to remove class names from
-- _`classNames`_ (String) - Class names to remove (each as an argument)
+- _`classNames`_ (String|Array\<String\>) - Class names to remove
 - **returns** (HTMLElement) - Returns element given in `elm`
 
 ## Usage
@@ -17,4 +17,5 @@ removeClass(element, 'my-class');
 
 // Remove multiple classes
 removeClass(element, 'my-class', 'my-second-class', 'my-nth-class');
+removeClass(element, ['my-class, my-second-class, my-nth-class']);
 ```
