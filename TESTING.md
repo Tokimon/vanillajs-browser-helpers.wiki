@@ -52,32 +52,32 @@ npm test -- -t append -t addClass -b firefox -b chrome
 
 ### Test examples
 
-**Running all tests in all browsers**
+*Running all tests in all browsers*
 ```
 npm test
 ```
 
-**Running all tests in a specific browser**
+*Running all tests in a specific browser*
 ```
 npm test -- -b firefox
 ```
 
-**Running a specific tests in a specific browser**
+*Running a specific tests in a specific browser*
 ```
 npm test -- -b firefox -t append
 ```
 
-**Running a specific tests in multiple browsers**
+*Running a specific tests in multiple browsers*
 ```
 npm test -- -b firefox -b chrome -t append
 ```
 
-**Running multiple tests in multiple browsers**
+*Running multiple tests in multiple browsers*
 ```
 npm test -- -b firefox -b chrome -t append -t prepend
 ```
 
-**Running with coverage report**
+*Running with coverage report*
 ```
 npm test -- -c
 
@@ -85,7 +85,7 @@ npm test -- -c
 npm test -- -cb firefox -t append
 ```
 
-**Running with the simple progress report**
+*Running with the simple progress report*
 ```
 npm test -- -s
 
