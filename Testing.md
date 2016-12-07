@@ -111,31 +111,20 @@ npm run spec
 
 **CLI parameters**
 
-- `--modern/-m`: Don't transpile the files with Babel (files are just combined) - Files are not transpiled in test phase when no IE browser has been chosen (aka only modern browsers).
 - `--instrument/-i`: Instrument the code with Istanbul.
 - `--root/-r`: Same as in [test](#running-the-tests) and it builds the CJS tests in the 'spec/cjs' directory.
 - `--help/-h`: Show this description
 
 ### SPEC build examples
 
-*Transpiled**
+*Main test files**
 ```
 npm run spec
 ```
 
-*Transpiled with instrumentation*
+*Main test files with instrumentation*
 ```
 npm run spec -- -i
-```
-
-*Non transpiled*
-```
-npm run spec -- -m
-```
-
-*Non transpiled with instrumentation*
-```
-npm run spec -- -mi
 ```
 
 *CJS spec files*
@@ -143,7 +132,7 @@ npm run spec -- -mi
 npm run spec -- -r cjs
 ```
 
-*CJS spec files not transpiled with instrumentation*
+*CJS spec files with instrumentation*
 ```
-npm run spec -- -mir cjs
+npm run spec -- -ir cjs
 ```
