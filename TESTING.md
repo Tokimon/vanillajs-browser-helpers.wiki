@@ -1,5 +1,3 @@
-# Testing
-
 Testing is performed on multiple browsers via [Mocha](https://mochajs.org/)/[Chai](http://chaijs.com/)
 and [Karma](https://karma-runner.github.io/1.0/)
 
@@ -108,26 +106,37 @@ npm run spec
 **CLI parameters**
 
 - `--modern/-m`: Don't transpile the files with Babel (files are just combined) - Files are not transpiled in test phase when no IE browser has been chosen (aka only modern browsers).
-- `--instrument/-i`: Instrument the code with Istanbul
+- `--instrument/-i`: Instrument the code with Istanbul.
+- `--root/-r`: Same as in [test](#running-the-tests) and it builds the CJS tests in the 'spec/cjs' directory.
 
 ### SPEC build examples
 
-**Transpiled**
+*Transpiled**
 ```
 npm run spec
 ```
 
-**Transpiled with instrumentation**
+*Transpiled with instrumentation*
 ```
 npm run spec -- -i
 ```
 
-**Non transpiled**
+*Non transpiled*
 ```
 npm run spec -- -m
 ```
 
-**Non transpiled with instrumentation**
+*Non transpiled with instrumentation*
 ```
 npm run spec -- -mi
+```
+
+*CJS spec files*
+```
+npm run spec -- -r cjs
+```
+
+*CJS spec files not transpiled with instrumentation*
+```
+npm run spec -- -mir cjs
 ```
