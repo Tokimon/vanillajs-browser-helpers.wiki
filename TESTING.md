@@ -15,6 +15,12 @@ Run the install:
 npm install
 ```
 
+Build the polyfills needed:
+
+```
+npm run polyfills
+```
+
 ## Running the tests
 
 Run the test:
