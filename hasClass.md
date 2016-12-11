@@ -1,4 +1,4 @@
-#### Methods exported
+#### Exported methods
 
 - [hasClass](#hasclasselm-classnames-any)
 - [hasAnyClass](#hasanyclasselm-classnames)
