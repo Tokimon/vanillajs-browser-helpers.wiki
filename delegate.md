@@ -1,4 +1,4 @@
-**Methods exported**
+**Exported methods**
 
 - [delegate](#delegateelm-eventnames-delegation-handler)
 - [delegateBuilder](#delegatebuilderon)
