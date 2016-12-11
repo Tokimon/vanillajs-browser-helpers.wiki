@@ -1,4 +1,4 @@
-**Methods exported**
+**Exported methods**
 
 - [once](#onceelm-eventnames-handler)
 - [onceBuilder](#oncebuilderon-off)
