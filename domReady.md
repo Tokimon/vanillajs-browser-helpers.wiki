@@ -1,4 +1,4 @@
-**Methods exported**
+**Exported methods**
 
 - [domReady](#domreadyhandler)
 - [domReadyBuilder](#domreadybuilderon)
@@ -62,6 +62,6 @@ import { on } from 'vanillajs-browser-helpers/eventPlus';
 // No arguments
 const domReady = domReadyBuilder();
 
-// Designated event binder method 
+// Designated event binder method
 const domReady = domReadyBuilder(on);
 ```
