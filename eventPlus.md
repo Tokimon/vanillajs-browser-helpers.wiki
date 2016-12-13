@@ -18,13 +18,13 @@ Collection of more advanced event binding methods, using an inner cache to keep 
 
 <br>
 
-# on(elm, eventNames[, delegation], handler)
+# on([elm, ]eventNames[, delegation], handler)
 
 Bind event handler for one or more event names (space separated).
 
 ### Parameters
 
-- _`elm`_ (HTMLElement) - DOM element to bind the event to
+- _`elm`_ (HTMLElement) - _[default=document]_ DOM element to bind the event to
 - _`eventNames`_ (String|Array\<String\>) - Event names to bind the handler to
 - _`delegation`_ (String) - _[optional]_ CSS Selector that matches the element(s) to delegate the event to
 - _`handler`_ (Function) - Handler to bind to the event
@@ -64,7 +64,7 @@ on(element, 'click.name.space', (e) => { /* do stuff */ });
 <br><br>
 
 
-# off(elm[, eventNames[, delegation][, handler]])
+# off([elm[, eventNames[, delegation][, handler]]])
 
 Remove events for the given element. If no handler function is defined it removes all handlers for the given events. If no event names has been defined it removes all events bound to the element.
 
@@ -73,7 +73,7 @@ In order to remove all handlers on the element, all handlers must have been boun
 
 ### Parameters
 
-- _`elm`_ (HTMLElement) - HTML Element to bind the event to
+- _`elm`_ (HTMLElement) - _[default=document]_ HTML Element to bind the event to
 - _`eventNames`_ (String|Array\<String\>) - _[optional]_ Event names to remove from the DOM element
 - _`delegation`_ (String) - _[optional]_ Delegation selector to remove
 - _`handler`_ (Function) - _[optional]_ Handler to remove from the event
