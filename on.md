@@ -1,4 +1,4 @@
-# on(elm, eventNames, handler)
+# on([elm, ]eventNames, handler)
 
 Bind a handler to one or more event names on a DOM element.
 
