@@ -4,7 +4,7 @@ Bind a handler to one or more event names on a DOM element.
 
 ### Parameters
 
-- _`elm`_ (HTMLElement) - DOM Element to bind the event to
+- _`elm`_ (HTMLElement) - _[default=document]_ DOM Element to bind the event to
 - _`eventNames`_ (String|Array\<String\>) - Event names to bind the handler to
 - _`handler`_ (Function) - Handler to bind
 - **returns** (HTMLElement|NULL) - The DOM element given in `elm`
