@@ -1,4 +1,4 @@
-# off(elm, eventNames, handler)
+# off([elm, ]eventNames, handler)
 
 Remove a handler from one or more event names on a DOM element.
 
