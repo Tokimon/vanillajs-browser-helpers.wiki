@@ -4,7 +4,7 @@ Trigger one or more events on a DOM element.
 
 ### Parameters
 
-- _`elm`_ (HTMLElement) - [default=document] DOM Element to trigger the event on
+- _`elm`_ (HTMLElement) - _[default=document]_ DOM Element to trigger the event on
 - _`eventNames`_ (String|Array\<String\>) - Event names to trigger
 - _`data`_ (Object) - _[optional]_ Extra data to add to the triggered event
 - **returns** (HTMLElement) - The DOM element given in `elm` (or document)
