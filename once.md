@@ -5,7 +5,7 @@
 
 <br><br>
 
-# once(elm, eventNames, handler)
+# once([elm, ]eventNames, handler)
 
 Bind a single or multiple single fire event handlers for one or more event names on a DOM element.
 
