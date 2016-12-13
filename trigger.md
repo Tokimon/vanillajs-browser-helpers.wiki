@@ -1,4 +1,4 @@
-# trigger(elm, eventNames[, data])
+# trigger([elm, ]eventNames[, data])
 
 Trigger one or more events on a DOM element.
 
