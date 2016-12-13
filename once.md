@@ -11,7 +11,7 @@ Bind a single or multiple single fire event handlers for one or more event names
 
 ### Parameters
 
-- _`elm`_ (HTMLElement) - DOM Element to bind the event to
+- _`elm`_ (HTMLElement) - [default=document] DOM Element to bind the event to
 - _`eventNames`_ (String|Array\<String\>) - Space separated string of event names to bind the handler to
 - _`handler`_ (Function) - Handler to bind
 - **returns** (Function) - The actual handler bound to the event, so it can be unbound
