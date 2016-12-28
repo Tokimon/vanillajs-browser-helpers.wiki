@@ -11,6 +11,7 @@ for more advanced selector conversions I suggest looking at libraries like
 **Supported selectors**
 
 - `N`: Element type (eg. 'div')
+- `#id`: ID
 - `.class`: Class name
 - `[attr="value"]`: Attribute with (optional) value
 
@@ -67,11 +68,11 @@ Creates an object describing the given selector parsing.
 
 ### Parameters
 
-- _`selector`_ (String) - The selector to create the DOM element from
+- _`selector`_ (String) - The CSS selector to parse
 - **returns** (*SelectorParsing*) - The parsing mapping
 
 **_SelectorParsing_**
-- _`tagName`_ (String) - The parsed tag names
+- _`tagName`_ (String) - The tag name
 - _`attributes`_ (Object) - The parsed attributes in key/value pairs
 
 
