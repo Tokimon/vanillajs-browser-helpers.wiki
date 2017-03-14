@@ -11,15 +11,15 @@ Finds DOM elements with a given class name
 ## Usage
 
 ```javascript
-import findByTagName from 'vanillajs-browser-helpers/findByTagName';
+import findByClass from 'vanillajs-browser-helpers/findByClass';
 
 // Basic
-findByTagName('div');
+findByClass('.myclass');
 
 // Multiple tag names
-findByTagName('input, textarea');
-findByTagName(['input', 'textarea']);
+findByClass('.myclass, .my2ndclass');
+findByClass(['.myclass', '.my2ndclass']);
 
 // With context element
-findByTagName('div', document.querySelector('.some-element'));
+findByClass('.myclass', document.querySelector('.some-element'));
 ```
